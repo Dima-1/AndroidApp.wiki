@@ -1,7 +1,3 @@
-Welcome to the wiki!
-
-Basemap
-
 There are two type of basemap World_basemap and World_basemap_mini
 1. Get new data from database (job on tile server) to the /mnt/home-hdd/basemap/mapnik-db ( cites,point,polygon,line) with python tools https://tile.osmand.net:8080/job/Maps_ExtractBasemapSource/
 2. Split data into tiles something like quadtree https://builder.osmand.net:8080/view/Generate%20Maps/job/Basemap_SplitRoadsIntoTiles/
