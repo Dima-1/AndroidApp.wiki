@@ -15,3 +15,18 @@ parameter for `mini` 50-20/*
 parameter for `full` 20-5/*   
 parameter for `mini + full` *  
 4. Generate map `mini` - for mini, `full` - for std (World_basemap)  https://builder.osmand.net:8080/view/Generate%20Maps/job/Basemap_GenerateMap/
+
+***
+`Binary index World_basemap_mini.obf version = 2 edition = Wed Jun 10 13:09:01 EEST 2020`  
+`1 Map data basemap - 34310807 bytes`  
+	`1.1 Map level minZoom = 9, maxZoom = 22, size = 10846496 bytes `  
+		`Bounds (left top - right bottom) : -180, 85.0511 NE - 180, -85.0511 NE`  
+	`1.2 Map level minZoom = 6, maxZoom = 8, size = 18618558 bytes `  
+		`Bounds (left top - right bottom) : -180, 85.0511 NE - 180, -85.0511 NE`  
+	`1.3 Map level minZoom = 4, maxZoom = 5, size = 3783419 bytes `  
+		`Bounds (left top - right bottom) : -180, 85.0511 NE - 180, -85.0511 NE`  
+	`1.4 Map level minZoom = 3, maxZoom = 3, size = 820398 bytes `  
+		`Bounds (left top - right bottom) : -180, 85.0511 NE - 180, -85.0511 NE`  
+	`1.5 Map level minZoom = 1, maxZoom = 2, size = 235076 bytes `  
+		`Bounds (left top - right bottom) : -180, 85.0511 NE - 180, -85.0511 NE`  
+`2 Poi data basemap - 6072500 bytes`  
