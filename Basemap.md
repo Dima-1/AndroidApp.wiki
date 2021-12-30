@@ -1,5 +1,6 @@
 There are two type of basemap World_basemap and World_basemap_mini
-1. Get new data from database (job on tile server) to the builder:/mnt/home-hdd/basemap/mapnik-db ( cites,point,polygon,line) with python tools https://tile.osmand.net:8080/job/Maps_ExtractBasemapSource/
+1.https://tile.osmand.net:8080/job/Maps_ExtractBasemapSource/ 
+Get new data from database (job on tile server) to the builder:/mnt/home-hdd/basemap/mapnik-db ( cites,point,polygon,line) with python tools(https://github.com/osmandapp/OsmAnd-tools/tree/master/obf-generation/basemap) 
 2. Split data into tiles something like quadtree https://builder.osmand.net:8080/view/Generate%20Maps/job/Basemap_SplitRoadsIntoTiles/   
 for f in $(ls line_${FILTER}.osm.gz); do   
 BASEFILE=${f::-7}  
